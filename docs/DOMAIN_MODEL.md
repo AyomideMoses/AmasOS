@@ -94,8 +94,9 @@ Responsibilities:
 - Apply retention and deletion policies.
 - Avoid storing private file contents in source control.
 
+File Management owns stored file content, file records and their storage lifecycle.
 The owning domain module remains responsible for the meaning
-and lifecycle of its attachment relationships.
+and lifecycle of its attachment associations.
 
 #### Audit and history
 
@@ -446,7 +447,7 @@ The following relationships are proposed for detailed design.
 
 | Source module | Target module | Relationship |
 |---|---|---|
-| Goals | Projects | Goals and Projects may reference each other; project progress may contribute to goal progress. |
+| Goals | Projects | Goals and Projects may maintain explicit references to one another where appropriate. Projects remains authoritative for project progress. Goals may consume explicitly configured project progress as an input to goal progress calculations, but Projects must not directly modify goal progress. |
 | Goals | Learning | Goals may reference learning activities. |
 | Goals | Reading | Goals may reference reading activities. |
 | Goals | Calendar | Commitments may be associated with scheduled events. |

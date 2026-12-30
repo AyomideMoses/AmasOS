@@ -65,7 +65,7 @@ one-time commitments.
 
 Expected capabilities:
 - Create and manage goals.
-- Break goals into actionable commitments.
+- Associate goals with actionable commitments and other relevant activities where appropriate.
 - Track completion and progress.
 - Support recurring commitments and routines.
 - Preserve execution history.
